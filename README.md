@@ -110,7 +110,7 @@ demo.launch(share=True, server_port=7862)
 ## OUTPUT:
 
 
-<img width="1235" height="907" alt="image" src="https://github.com/user-attachments/assets/8da76c34-9ab3-4c0c-a987-916283aa6c99" />
+<img width="835" height="730" alt="image" src="https://github.com/user-attachments/assets/d55030aa-137d-47bb-803c-1ee27b6423dc" />
 
 
 ## RESULT
